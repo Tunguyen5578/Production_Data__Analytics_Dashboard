@@ -1,0 +1,46 @@
+well_id,well_name,operator,field,basin,spud_date,completion_date,lat,long,formation,measured_depth,lateral_length
+WELL_0001,EOG Resources_Haynesville Shale_Well_1,EOG Resources,Haynesville Shale,Haynesville,2022-09-28,2023-03-13,42.932893,-97.434648,Haynesville,11121.0,4800.0
+WELL_0002,EOG Resources_Eagle Ford Shale_Well_2,EOG Resources,Eagle Ford Shale,Eagle Ford,2022-04-10,2022-09-20,41.285669,-103.773571,Upper Eagle Ford,14789.0,10660.0
+WELL_0003,Pioneer_Bakken Field_Well_3,Pioneer,Bakken Field,Bakken,2022-10-04,2023-01-04,31.997572,-98.227679,Three Forks,11024.0,6330.0
+WELL_0004,Chevron_Eagle Ford Shale_Well_4,Chevron,Eagle Ford Shale,Eagle Ford,2023-04-21,2023-08-18,33.426322,-98.98323,Lower Eagle Ford,13496.0,5597.0
+WELL_0005,ExxonMobil_Haynesville Shale_Well_5,ExxonMobil,Haynesville Shale,Haynesville,2022-05-11,2022-10-18,38.973532,-102.124235,Haynesville,8455.0,11591.0
+WELL_0006,Devon Energy_Haynesville Shale_Well_6,Devon Energy,Haynesville Shale,Haynesville,2022-08-30,2022-11-06,25.367224,-101.460168,Haynesville,9687.0,9466.0
+WELL_0007,EOG Resources_Haynesville Shale_Well_7,EOG Resources,Haynesville Shale,Haynesville,2022-02-04,2022-06-21,33.994394,-101.995403,Haynesville,13288.0,7401.0
+WELL_0008,Devon Energy_Bakken Field_Well_8,Devon Energy,Bakken Field,Bakken,2023-04-22,2023-08-22,44.37255,-99.052705,Three Forks,10766.0,11413.0
+WELL_0009,ExxonMobil_Haynesville Shale_Well_9,ExxonMobil,Haynesville Shale,Haynesville,2023-12-03,2024-03-11,44.424279,-95.779479,Haynesville,11778.0,8694.0
+WELL_0010,Pioneer_Delaware Basin_Well_10,Pioneer,Delaware Basin,Permian,2023-05-08,2023-08-16,31.814291,-102.182064,Spraberry,8109.0,7387.0
+WELL_0011,Continental Resources_Delaware Basin_Well_11,Continental Resources,Delaware Basin,Permian,2022-05-19,2022-11-09,41.257719,-95.980921,Spraberry,13399.0,4592.0
+WELL_0012,Pioneer_Bakken Field_Well_12,Pioneer,Bakken Field,Bakken,2022-05-15,2022-09-24,39.335857,-100.360122,Middle Bakken,8445.0,6488.0
+WELL_0013,ConocoPhillips_Marcellus Shale_Well_13,ConocoPhillips,Marcellus Shale,Marcellus,2023-11-15,2024-04-26,31.318601,-97.826322,Marcellus,10680.0,11774.0
+WELL_0014,EOG Resources_Eagle Ford Shale_Well_14,EOG Resources,Eagle Ford Shale,Eagle Ford,2022-08-06,2023-01-31,42.732245,-98.568248,Lower Eagle Ford,11659.0,7420.0
+WELL_0015,EOG Resources_Bakken Field_Well_15,EOG Resources,Bakken Field,Bakken,2023-11-22,2024-03-23,45.602563,-98.770928,Three Forks,11943.0,9564.0
+WELL_0016,Continental Resources_Marcellus Shale_Well_16,Continental Resources,Marcellus Shale,Marcellus,2022-08-19,2023-02-03,37.416345,-101.766327,Marcellus,14600.0,8791.0
+WELL_0017,Pioneer_Eagle Ford Shale_Well_17,Pioneer,Eagle Ford Shale,Eagle Ford,2023-08-01,2023-11-10,43.586769,-97.032559,Upper Eagle Ford,14100.0,10429.0
+WELL_0018,Pioneer_Haynesville Shale_Well_18,Pioneer,Haynesville Shale,Haynesville,2022-11-27,2023-05-24,45.6101,-100.501962,Haynesville,8770.0,5823.0
+WELL_0019,ExxonMobil_Delaware Basin_Well_19,ExxonMobil,Delaware Basin,Permian,2022-09-16,2023-02-25,28.787085,-98.125016,Wolfcamp,11394.0,9539.0
+WELL_0020,Continental Resources_Bakken Field_Well_20,Continental Resources,Bakken Field,Bakken,2023-01-09,2023-04-10,36.932184,-96.266791,Three Forks,10545.0,11774.0
+WELL_0021,Pioneer_Haynesville Shale_Well_21,Pioneer,Haynesville Shale,Haynesville,2023-05-25,2023-08-31,36.436716,-100.690339,Haynesville,9994.0,4295.0
+WELL_0022,Pioneer_Delaware Basin_Well_22,Pioneer,Delaware Basin,Permian,2023-07-20,2023-12-13,31.408869,-94.009075,Spraberry,9677.0,5159.0
+WELL_0023,Chevron_Haynesville Shale_Well_23,Chevron,Haynesville Shale,Haynesville,2023-11-03,2024-03-11,30.567271,-96.606509,Haynesville,13331.0,5901.0
+WELL_0024,Pioneer_Marcellus Shale_Well_24,Pioneer,Marcellus Shale,Marcellus,2023-09-02,2024-01-09,34.172962,-95.019249,Marcellus,13588.0,5206.0
+WELL_0025,EOG Resources_Eagle Ford Shale_Well_25,EOG Resources,Eagle Ford Shale,Eagle Ford,2023-10-22,2024-02-17,30.065544,-96.177355,Upper Eagle Ford,13667.0,6789.0
+WELL_0026,ExxonMobil_Haynesville Shale_Well_26,ExxonMobil,Haynesville Shale,Haynesville,2023-10-02,2024-01-08,46.54479,-102.48727,Haynesville,10387.0,4908.0
+WELL_0027,Continental Resources_Bakken Field_Well_27,Continental Resources,Bakken Field,Bakken,2022-05-24,2022-10-20,47.589872,-98.317005,Middle Bakken,9826.0,11970.0
+WELL_0028,EOG Resources_Haynesville Shale_Well_28,EOG Resources,Haynesville Shale,Haynesville,2022-02-06,2022-05-08,39.561334,-100.270672,Haynesville,10444.0,9808.0
+WELL_0029,Devon Energy_Eagle Ford Shale_Well_29,Devon Energy,Eagle Ford Shale,Eagle Ford,2022-04-30,2022-07-31,39.766728,-103.07446,Upper Eagle Ford,9131.0,11188.0
+WELL_0030,Devon Energy_Haynesville Shale_Well_30,Devon Energy,Haynesville Shale,Haynesville,2022-08-15,2023-02-02,27.333845,-96.701481,Haynesville,8035.0,5286.0
+WELL_0031,Devon Energy_Bakken Field_Well_31,Devon Energy,Bakken Field,Bakken,2022-06-12,2022-10-29,47.872522,-102.064822,Three Forks,8127.0,7951.0
+WELL_0032,Continental Resources_Haynesville Shale_Well_32,Continental Resources,Haynesville Shale,Haynesville,2022-07-14,2022-09-28,32.085398,-98.032057,Haynesville,11562.0,9091.0
+WELL_0033,ConocoPhillips_Marcellus Shale_Well_33,ConocoPhillips,Marcellus Shale,Marcellus,2023-03-14,2023-05-20,39.516188,-95.257076,Marcellus,11518.0,8615.0
+WELL_0034,EOG Resources_Midland Basin_Well_34,EOG Resources,Midland Basin,Permian,2023-10-21,2023-12-23,25.559267,-96.899805,Spraberry,9240.0,11524.0
+WELL_0035,Devon Energy_Marcellus Shale_Well_35,Devon Energy,Marcellus Shale,Marcellus,2023-01-08,2023-03-14,33.51365,-103.829977,Marcellus,14498.0,7425.0
+WELL_0036,Continental Resources_Marcellus Shale_Well_36,Continental Resources,Marcellus Shale,Marcellus,2022-04-09,2022-08-06,44.619217,-100.761062,Marcellus,10696.0,10809.0
+WELL_0037,Chevron_Eagle Ford Shale_Well_37,Chevron,Eagle Ford Shale,Eagle Ford,2023-07-20,2023-11-14,46.390387,-103.225423,Upper Eagle Ford,9462.0,9369.0
+WELL_0038,ConocoPhillips_Bakken Field_Well_38,ConocoPhillips,Bakken Field,Bakken,2023-05-05,2023-07-05,32.418668,-94.664632,Middle Bakken,8956.0,9671.0
+WELL_0039,Chevron_Marcellus Shale_Well_39,Chevron,Marcellus Shale,Marcellus,2023-06-22,2023-11-27,30.89276,-97.273349,Marcellus,8571.0,4041.0
+WELL_0040,EOG Resources_Haynesville Shale_Well_40,EOG Resources,Haynesville Shale,Haynesville,2022-01-20,2022-05-24,26.631641,-99.635378,Haynesville,8355.0,11093.0
+WELL_0041,Chevron_Haynesville Shale_Well_41,Chevron,Haynesville Shale,Haynesville,2023-12-28,2024-04-28,25.826672,-98.878422,Haynesville,11799.0,6292.0
+WELL_0042,Devon Energy_Bakken Field_Well_42,Devon Energy,Bakken Field,Bakken,2022-11-01,2023-02-20,25.893199,-100.664079,Three Forks,11760.0,6613.0
+WELL_0043,Pioneer_Marcellus Shale_Well_43,Pioneer,Marcellus Shale,Marcellus,2023-09-12,2023-11-15,35.517099,-94.737746,Marcellus,9361.0,7291.0
+WELL_0044,Pioneer_Eagle Ford Shale_Well_44,Pioneer,Eagle Ford Shale,Eagle Ford,2023-10-18,2023-12-29,47.299348,-96.139454,Lower Eagle Ford,8287.0,7191.0
+WELL_0045,Chevron_Eagle Ford Shale_Well_45,Chevron,Eagle Ford Shale,Eagle Ford,2022-12-12,2023-05-21,29.239675,-103.110397,Upper Eagle Ford,10998.0,9508.0

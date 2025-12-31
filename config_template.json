@@ -1,0 +1,7 @@
+{
+  "host": "your-mysql-server.com",
+  "port": 3306,
+  "database": "production_dw",
+  "user": "analytics_user",
+  "password": "your_secure_password"
+}

@@ -1,0 +1,21 @@
+well_id,well_name,operator,field,ip30,cumulative_oil_bbl,current_oil_rate_bbl_d,days_on_production
+WELL_0001,EOG Resources_Haynesville Shale_Well_1,EOG Resources,Haynesville Shale,645.483988771109,18058.0,19.77333333333333,660
+WELL_0002,EOG Resources_Eagle Ford Shale_Well_2,EOG Resources,Eagle Ford Shale,2286.489806750156,14618.3,20.84666666666667,731
+WELL_0003,Pioneer_Bakken Field_Well_3,Pioneer,Bakken Field,2142.7783212504173,19416.3,9.826666666666666,728
+WELL_0004,Chevron_Eagle Ford Shale_Well_4,Chevron,Eagle Ford Shale,896.6161191062276,16418.600000000002,22.13,502
+WELL_0005,ExxonMobil_Haynesville Shale_Well_5,ExxonMobil,Haynesville Shale,601.8220057974254,14398.099999999999,14.016666666666667,731
+WELL_0006,Devon Energy_Haynesville Shale_Well_6,Devon Energy,Haynesville Shale,2517.282442626949,14570.7,21.90333333333333,731
+WELL_0007,EOG Resources_Haynesville Shale_Well_7,EOG Resources,Haynesville Shale,2872.864328978465,15856.8,18.386666666666667,731
+WELL_0008,Devon Energy_Bakken Field_Well_8,Devon Energy,Bakken Field,1757.8406464502193,20293.5,22.76666666666667,498
+WELL_0009,ExxonMobil_Haynesville Shale_Well_9,ExxonMobil,Haynesville Shale,2859.729011401893,11962.2,30.56,296
+WELL_0010,Pioneer_Delaware Basin_Well_10,Pioneer,Delaware Basin,1938.6854446896973,15339.900000000001,14.656666666666666,504
+WELL_0011,Continental Resources_Delaware Basin_Well_11,Continental Resources,Delaware Basin,2551.5986893598883,14122.0,24.889999999999997,731
+WELL_0012,Pioneer_Bakken Field_Well_12,Pioneer,Bakken Field,989.4778369732411,12995.1,20.816666666666663,731
+WELL_0013,ConocoPhillips_Marcellus Shale_Well_13,ConocoPhillips,Marcellus Shale,2045.6347108447321,11862.7,19.63,250
+WELL_0014,EOG Resources_Eagle Ford Shale_Well_14,EOG Resources,Eagle Ford Shale,558.1798393395646,16277.900000000001,24.290000000000006,701
+WELL_0015,EOG Resources_Bakken Field_Well_15,EOG Resources,Bakken Field,1370.8415111329934,14587.599999999999,18.96333333333333,284
+WELL_0016,Continental Resources_Marcellus Shale_Well_16,Continental Resources,Marcellus Shale,1869.9297081202183,21045.6,23.09,698
+WELL_0017,Pioneer_Eagle Ford Shale_Well_17,Pioneer,Eagle Ford Shale,1531.5441922785662,11748.5,20.02333333333333,418
+WELL_0018,Pioneer_Haynesville Shale_Well_18,Pioneer,Haynesville Shale,1096.4921494758505,19422.0,14.91333333333333,588
+WELL_0019,ExxonMobil_Delaware Basin_Well_19,ExxonMobil,Delaware Basin,1835.8186838264085,20410.6,22.4,676
+WELL_0020,Continental Resources_Bakken Field_Well_20,Continental Resources,Bakken Field,1473.0041968354078,19949.8,20.64,632
